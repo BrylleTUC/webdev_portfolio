@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: #111;
+  color: white;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #00bcd4;
+}
+
+/* HOME */
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+  height: 100vh;
+  padding: 50px 10%;
+}
+
+.home-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.profile-photo {
+  width: 250px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.intro h2 {
+  font-size: 2rem;
+}
+
+.intro h3 {
+  font-size: 1.3rem;
+  color: #00796b;
+}
+
+.intro p {
+  margin: 15px 0;
+}
+
+.btn {
+  background: #00796b;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #004d40;
+}
+
+/* ABOUT */
+.about, .education, .awards {
+  padding: 80px 10%;
+  background: #fff;
+}
+
+.about h2, .education h2, .awards h2 {
+  margin-bottom: 20px;
+  color: #00796b;
+  text-align: center;
+}
+
+/* EDUCATION */
+.edu-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px 0;
+  gap: 40px;
+}
+
+.edu-card.reverse {
+  flex-direction: row-reverse;
+}
+
+.edu-details {
+  flex: 1;
+}
+
+.edu-image {
+  width: 40%;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* AWARDS */
+.awards ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.awards li {
+  margin: 10px 0;
+  background: #e0f2f1;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #fff;
+}
